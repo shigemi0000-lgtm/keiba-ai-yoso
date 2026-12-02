@@ -1,0 +1,22 @@
+
+body{margin:0;background:#0d1526;color:#f2f2f2;font-family:'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif}
+header{border-top:6px solid #e8b85a;padding:18px 16px 6px;max-width:980px;margin:auto}
+header .brand{color:#e8b85a;font-weight:700}
+header h1{margin:4px 0 2px;font-size:26px}
+header .date{color:#9aa4b8}
+nav{position:sticky;top:0;background:#0d1526ee;padding:8px 12px;display:flex;gap:8px;flex-wrap:wrap;max-width:980px;margin:auto;z-index:2}
+nav a{color:#0d1526;background:#e8b85a;border-radius:16px;padding:4px 12px;text-decoration:none;font-size:14px;font-weight:700}
+main{max-width:980px;margin:auto;padding:0 12px 40px}
+h2{color:#e8b85a;border-bottom:2px solid #1d2a44;padding-bottom:6px;margin-top:28px}
+h3{margin:18px 0 8px;color:#cfd6e4}
+.race{background:#16213a;border-radius:14px;padding:12px;margin:12px 0}
+.race .head{font-weight:700;margin-bottom:8px}
+.imgs{display:flex;gap:10px;flex-wrap:wrap}
+.imgs img{width:100%;max-width:460px;border-radius:8px}
+.item{background:#16213a;border-radius:14px;padding:12px;margin:12px 0}
+.item .t{color:#9aa4b8;font-size:13px}
+.item pre{white-space:pre-wrap;font-family:inherit;margin:6px 0 0;color:#dfe4ee;font-size:14px}
+.item img{width:100%;max-width:560px;border-radius:8px;margin-top:6px}
+.none{color:#9aa4b8}
+footer{max-width:980px;margin:auto;padding:16px 12px 40px;color:#9aa4b8;font-size:13px}
+.days a{color:#e8b85a;margin-right:12px}
