@@ -50,4 +50,10 @@ footer{color:#8d98ad;font-size:12px;padding:20px 0 40px;border-top:1px solid #1d
 #lb.on{display:flex}
 @media(max-width:640px){h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs{grid-template-columns:1fr}
  .imgs .candle{display:none}.race.open .imgs .candle{display:block}.more{display:inline-block}}
+.stime{font-size:20px;font-weight:800;color:#e8b85a;margin-right:8px}
+.rsub{color:#8d98ad;font-size:13px;flex:1;margin-left:8px}
+.badge.gold{background:#e8b85a;color:#0b1220;font-weight:700}
+.race.past{opacity:.55}
+.showall{margin-left:auto;font-size:13px;color:#8d98ad;display:flex;align-items:center;gap:4px}
+.donehead{color:#8d98ad;margin-top:24px}
 .more{display:none;margin-top:8px;background:none;border:1px solid #2a3858;color:#e8b85a;border-radius:8px;padding:4px 10px;font-size:13px}
