@@ -35,6 +35,16 @@ h1{margin:2px 0 0;font-size:24px}
 .badge.done{background:#e8b85a22;color:#e8b85a}
 .summary{margin:6px 0 8px;font-size:14px;color:#dfe4ee;white-space:pre-wrap}
 .imgs{display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:12px}
+.imgs:has(.res){grid-template-columns:minmax(0,340px) minmax(0,340px) minmax(0,300px)}
+.res{background:#0b1220;border-radius:10px;padding:10px 12px;font-size:13px}
+.res-h{color:#e8b85a;font-weight:700;margin:6px 0 4px}
+.res table{width:100%;border-collapse:collapse}
+.res td,.res th{padding:2px 4px;vertical-align:top;text-align:left}
+.res .rk{color:#8d98ad;width:36px}.res .num{font-weight:700;width:24px}.res .mk{color:#e8b85a}
+.res .pays th{color:#8d98ad;font-weight:400;width:56px}
+.our{border-radius:8px;padding:6px 8px;margin-top:6px;background:#16213a}
+.our .pl{float:right;font-weight:700}.our.win .pl{color:#ff7a7a}.our.lose .pl,.our.part .pl{color:#8d98ad}
+.our .hits{color:#cfd6e4;margin-top:2px}
 .imgs img{width:100%;border-radius:10px;cursor:zoom-in;display:block;background:#0b1220}
 .imgs .wait{border:1px dashed #2a3858;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8d98ad;font-size:13px;min-height:120px;text-align:center;padding:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
@@ -48,7 +58,7 @@ footer{color:#8d98ad;font-size:12px;padding:20px 0 40px;border-top:1px solid #1d
 #lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
 #lb img{max-width:100%;max-height:100%;border-radius:8px}
 #lb.on{display:flex}
-@media(max-width:640px){h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs{grid-template-columns:1fr}
+@media(max-width:640px){h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs,.imgs:has(.res){grid-template-columns:1fr}
  .imgs .candle{display:none}.race.open .imgs .candle{display:block}.more{display:inline-block}}
 .stime{font-size:20px;font-weight:800;color:#e8b85a;margin-right:8px}
 .rsub{color:#8d98ad;font-size:13px;flex:1;margin-left:8px}
