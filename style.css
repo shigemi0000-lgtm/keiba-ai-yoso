@@ -38,6 +38,7 @@ h1{margin:2px 0 0;font-size:24px}
 .imgs:has(.res){grid-template-columns:minmax(0,340px) minmax(0,340px) minmax(0,300px)}
 .imgs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
 .imgs3 img{width:100%;border-radius:10px;cursor:zoom-in;display:block}
+.imgs3 .wait{border:1px dashed #2a3858;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8d98ad;font-size:13px;min-height:120px;padding:10px;text-align:center}
 .res{background:#0b1220;border-radius:10px;padding:10px 12px;font-size:13px}
 .res-h{color:#e8b85a;font-weight:700;margin:6px 0 4px}
 .res table{width:100%;border-collapse:collapse}
