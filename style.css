@@ -36,6 +36,8 @@ h1{margin:2px 0 0;font-size:24px}
 .summary{margin:6px 0 8px;font-size:14px;color:#dfe4ee;white-space:pre-wrap}
 .imgs{display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:12px}
 .imgs:has(.res){grid-template-columns:minmax(0,340px) minmax(0,340px) minmax(0,300px)}
+.imgs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.imgs3 img{width:100%;border-radius:10px;cursor:zoom-in;display:block}
 .res{background:#0b1220;border-radius:10px;padding:10px 12px;font-size:13px}
 .res-h{color:#e8b85a;font-weight:700;margin:6px 0 4px}
 .res table{width:100%;border-collapse:collapse}
@@ -58,7 +60,7 @@ footer{color:#8d98ad;font-size:12px;padding:20px 0 40px;border-top:1px solid #1d
 #lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
 #lb img{max-width:100%;max-height:100%;border-radius:8px}
 #lb.on{display:flex}
-@media(max-width:640px){h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs,.imgs:has(.res){grid-template-columns:1fr}
+@media(max-width:640px){.imgs3{grid-template-columns:1fr}h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs,.imgs:has(.res){grid-template-columns:1fr}
  .imgs .candle{display:none}.race.open .imgs .candle{display:block}.more{display:inline-block}}
 .stime{font-size:20px;font-weight:800;color:#e8b85a;margin-right:8px}
 .rsub{color:#8d98ad;font-size:13px;flex:1;margin-left:8px}
