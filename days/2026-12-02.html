@@ -22,4 +22,4 @@ window.addEventListener('load',()=>{const h=decodeURIComponent(location.hash.sli
 // 今日のページは2分ごとに自動で読み直す（見ているタブと位置はそのまま）
 window.addEventListener('load',()=>{const y=sessionStorage.getItem('y');if(y){window.scrollTo(0,+y);sessionStorage.removeItem('y');}
 if(document.body.dataset.today==='1'){setInterval(()=>{if(document.visibilityState==='visible'&&!document.getElementById('lb').classList.contains('on')){sessionStorage.setItem('y',window.scrollY);location.reload();}},120000);}});
-</script></body></html>
+</script><p style='text-align:center;color:#8d98ad;font-size:12px'>アクセス数を集計しています（Cookieは使わず、個人は特定しません）。</p><script>(function(){var p=location.pathname.replace(/index\.html$/,''),k='gc:'+p;try{if(location.hash!=='#toggle-goatcounter'&&sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){}window.goatcounter={path:p};var s=document.createElement('script');s.async=true;s.setAttribute('data-goatcounter','https://shigemi0000.goatcounter.com/count');s.src='https://gc.zgo.at/count.js';document.body.appendChild(s);})();</script></body></html>
